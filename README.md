@@ -10,7 +10,8 @@
 - After Effects is heavy AF and paywalled. 
 - Creators like us need a **lightweight, offline, free** desktop tool with AM-style FX. 🔥
 
-So we said: *“fuck it, let’s build our own.”*
+So we s
+aid: *“fuck it, let’s build our own.”*
 
 ---
 
